@@ -464,6 +464,18 @@ p {
   font-size: 1.25rem;
 }
 
+.offer-row {
+  display: grid;
+  gap: 0.25rem 2rem;
+  align-items: center;
+}
+
+@media (min-width: 700px) {
+  .offer-row {
+    grid-template-columns: minmax(14rem, 18rem) minmax(0, 1fr);
+  }
+}
+
 .price {
   font-size: 2rem;
   font-weight: 800;
