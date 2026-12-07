@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CampCard from '../../components/CampCard.astro';
+import EventCard from '../../components/EventCard.astro';
 import { getCollection } from 'astro:content';
 
 const camps = (await getCollection('camps')).sort(
@@ -8,11 +9,12 @@ const camps = (await getCollection('camps')).sort(
 );
 const campsBeforeSpring = camps.filter((camp) => camp.data.startDate.getUTCFullYear() < 2027);
 const campsFrom2027 = camps.filter((camp) => camp.data.startDate.getUTCFullYear() >= 2027);
+const winterVault = (await getCollection('events')).find((event) => event.id === 'winter-vault-series');
 ---
 
 <BaseLayout
   title="Camps & Training"
-  description="AZPVA camps in Queen Creek — Winter Camp, Spring Camp 2027, and Summer Camp."
+  description="AZPVA camps in Queen Creek — Winter Camp, Spring Camp 2027, and Summer Camp — plus the Winter Vault Series."
 >
   <section class="page-hero">
     <div class="container">
@@ -38,6 +40,16 @@ const campsFrom2027 = camps.filter((camp) => camp.data.startDate.getUTCFullYear(
             href={`/camps/${camp.id}`}
           />
         ))}
+        {winterVault && (
+          <EventCard
+            title={winterVault.data.title}
+            dates={winterVault.data.dates}
+            summary={winterVault.data.summary}
+            type={winterVault.data.type}
+            location={winterVault.data.location}
+            href={`/events/${winterVault.id}`}
+          />
+        )}
         <CampCard
           title="Spring Camp 2027"
           summary="Details are coming soon."
