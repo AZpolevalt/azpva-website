@@ -4,8 +4,10 @@ import CampCard from '../components/CampCard.astro';
 import { getCollection } from 'astro:content';
 
 const camps = (await getCollection('camps'))
-  .sort((a, b) => a.data.startDate.valueOf() - b.data.startDate.valueOf())
-  .slice(0, 2);
+  .filter((camp) => camp.data.status !== 'closed')
+  .sort((a, b) => a.data.startDate.valueOf() - b.data.startDate.valueOf());
+const campsBeforeSpring = camps.filter((camp) => camp.data.startDate.getUTCFullYear() < 2027);
+const campsFrom2027 = camps.filter((camp) => camp.data.startDate.getUTCFullYear() >= 2027);
 
 
 const mailchimpUrl =
@@ -112,7 +114,7 @@ const mailchimpUrl =
       <div class="feature-strip">
         <div class="feature"><strong>Specialty facility</strong><span class="muted">Not a side lane at a general practice — vault is the product.</span></div>
         <div class="feature"><strong>Video & technique</strong><span class="muted">Clear progressions and feedback that sticks between clinics.</span></div>
-        <div class="feature"><strong>Camps & travel</strong><span class="muted">Fall/Winter camps plus competitive trips like Reno Summit.</span></div>
+        <div class="feature"><strong>Camps & travel</strong><span class="muted">Camps plus competitive trips like Reno Summit.</span></div>
         <div class="feature"><strong>Reserve before you arrive</strong><span class="muted">Call to enroll; reserve clinics via PushPress — don’t arrive without a spot.</span></div>
       </div>
     </div>
@@ -123,12 +125,27 @@ const mailchimpUrl =
       <div class="section-head">
         <div>
           <p class="eyebrow" style="color: var(--red)">Upcoming</p>
-          <h2>Camps & training blocks</h2>
+          <h2>Camps</h2>
         </div>
         <a class="btn btn-secondary" href="/camps">All camps</a>
       </div>
       <div class="card-grid cols-2">
-        {camps.map((camp) => (
+        {campsBeforeSpring.map((camp) => (
+          <CampCard
+            title={camp.data.title}
+            dates={camp.data.dates}
+            summary={camp.data.summary}
+            price={camp.data.price}
+            status={camp.data.status}
+            href={`/camps/${camp.id}`}
+          />
+        ))}
+        <CampCard
+          title="Spring Camp 2027"
+          summary="Details are coming soon."
+          status="coming-soon"
+        />
+        {campsFrom2027.map((camp) => (
           <CampCard
             title={camp.data.title}
             dates={camp.data.dates}
@@ -140,7 +157,6 @@ const mailchimpUrl =
         ))}
       </div>
       <p style="margin-top: 1.25rem">
-        Looking for the Mon/Wed fall block? See <a href="/fall-training"><strong>Fall Training</strong></a>.
         Prefer the live clinic calendar? See <a href="/schedule"><strong>Calendar</strong></a>.
       </p>
     </div>
