@@ -464,6 +464,18 @@ p {
   font-size: 1.25rem;
 }
 
+.offer-row {
+  display: grid;
+  gap: 0.25rem 2rem;
+  align-items: center;
+}
+
+@media (min-width: 700px) {
+  .offer-row {
+    grid-template-columns: minmax(14rem, 18rem) minmax(0, 1fr);
+  }
+}
+
 .price {
   font-size: 2rem;
   font-weight: 800;
@@ -920,6 +932,35 @@ p {
 
 .coach-hero-media-single {
   max-width: 320px;
+}
+
+.coach-intro {
+  display: grid;
+  gap: 1rem;
+  margin: 0.35rem 0 0.25rem;
+}
+
+.coach-intro img {
+  width: min(100%, 14rem);
+  height: auto;
+  border-radius: 12px;
+  background: #e8eef5;
+}
+
+.coach-intro .list-check {
+  margin-bottom: 0;
+}
+
+@media (min-width: 700px) {
+  .coach-intro {
+    grid-template-columns: 11rem minmax(0, 1fr);
+    gap: 1.25rem;
+    align-items: center;
+  }
+
+  .coach-intro img {
+    width: 100%;
+  }
 }
 
 /* Coach photo gallery + lightbox */
