@@ -84,7 +84,7 @@ No Cloudflare dashboard or DNS changes are required for this fix — redeploy th
 - `/team` — Coaches + `/team/{slug}`
 - `/contact` — Phone, email, address
 
-Utility pages: `/fall-training`, `/schedule`, `/pole-rentals`, plus membership detail routes under `/memberships/*`.
+Utility pages: `/schedule`, `/pole-rentals`, plus membership detail routes under `/memberships/*`.
 
 ## Ask Maya (front-desk form)
 

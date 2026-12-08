@@ -49,8 +49,8 @@
 
 /Programs/Camps /camps 301
 /Programs/Camps/tabid/568/Default.aspx /camps 301
-/Programs/Camps/FallCamp /camps/fall-camp-2026 301
-/Programs/Camps/FallCamp/tabid/599/Default.aspx /camps/fall-camp-2026 301
+/Programs/Camps/FallCamp /camps/ 301
+/Programs/Camps/FallCamp/tabid/599/Default.aspx /camps/ 301
 /Programs/Camps/WinterCamp /camps/winter-camp-2026 301
 /Programs/Camps/WinterCamp/tabid/549/Default.aspx /camps/winter-camp-2026 301
 
@@ -58,6 +58,12 @@
 /EmailUpdatesSign-upList/tabid/562/Default.aspx /#email-updates 301
 /Newsletters /#email-updates 301
 /Newsletters/tabid/567/Default.aspx /#email-updates 301
+
+# Retired program pages
+/fall-training /camps/ 301
+/fall-training/ /camps/ 301
+/camps/fall-camp-2026 /camps/ 301
+/camps/fall-camp-2026/ /camps/ 301
 
 # Common clean paths people may bookmark
 /elite /memberships/elite 301

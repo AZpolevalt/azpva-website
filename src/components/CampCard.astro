@@ -1,11 +1,11 @@
 ---
 interface Props {
   title: string;
-  dates: string;
+  dates?: string;
   summary: string;
   price?: string;
   status?: string;
-  href: string;
+  href?: string;
 }
 
 const { title, dates, summary, price, status = 'open', href } = Astro.props;
@@ -16,8 +16,8 @@ const { title, dates, summary, price, status = 'open', href } = Astro.props;
     <h3>{title}</h3>
     <span class={`badge ${status}`}>{status.replace('-', ' ')}</span>
   </div>
-  <p class="muted">{dates}</p>
+  {dates && <p class="muted">{dates}</p>}
   <p>{summary}</p>
   {price && <p class="price" style="font-size:1.4rem; margin: 0.5rem 0 1rem">{price}</p>}
-  <a class="btn btn-primary" href={href}>Details</a>
+  {href && <a class="btn btn-primary" href={href}>Details</a>}
 </article>

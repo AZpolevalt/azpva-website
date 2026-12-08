@@ -5,7 +5,7 @@ order: 1
 pbs: PB 19'5" (5.92m)
 credentials: University of Illinois · World Championships Bronze Medal
 featured: true
-image: /images/coaches/dean-starkey.jpg
+image: /images/coaches/dean-starkey-2026-square.jpg
 gallery:
   - /images/dean/gallery/dean-01.jpeg
   - /images/dean/gallery/dean-02.jpeg
