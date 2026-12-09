@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { albumForCamp, loadPhotoArchive } from '../../lib/albums';
+import { campJsonLd } from '../../lib/structured-data';
 import { getCollection, render } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -13,15 +14,17 @@ export async function getStaticPaths() {
 
 const { camp } = Astro.props;
 const { Content } = await render(camp);
+const pageUrl = new URL(`/camps/${camp.id}/`, Astro.site).href;
+const jsonLd = campJsonLd(camp, pageUrl);
 const { registerUrl, registerCommuterUrl, registerOvernighterUrl } = camp.data;
 const hasDualRegister = Boolean(registerCommuterUrl || registerOvernighterUrl);
 const { albums, photosByAlbum } = await loadPhotoArchive();
 const campAlbum = albumForCamp(camp.id, albums);
 const campAlbumPhotos = campAlbum ? photosByAlbum.get(campAlbum.id) ?? [] : [];
-const campAlbumHref = campAlbum && campAlbumPhotos.length > 0 ? `/photos/${campAlbum.id}` : null;
+const campAlbumHref = campAlbum && campAlbumPhotos.length > 0 ? `/photos/${campAlbum.id}/` : null;
 ---
 
-<BaseLayout title={camp.data.title} description={camp.data.summary}>
+<BaseLayout title={camp.data.title} description={camp.data.summary} jsonLd={jsonLd}>
   <section class="page-hero">
     <div class="container">
       <p class="eyebrow">Camp</p>
@@ -59,7 +62,7 @@ const campAlbumHref = campAlbum && campAlbumPhotos.length > 0 ? `/photos/${campA
         {campAlbumHref && (
           <a class="btn btn-secondary" href={campAlbumHref}>Camp photos</a>
         )}
-        <a class="btn btn-secondary" href="/camps">All camps</a>
+        <a class="btn btn-secondary" href="/camps/">All camps</a>
       </p>
     </div>
   </section>

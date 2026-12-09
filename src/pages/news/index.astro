@@ -37,7 +37,7 @@ function formatIssueDate(date: Date) {
             <p class="muted" style="margin-top: 0">{formatIssueDate(issue.data.date)}</p>
             <h2 style="font-size: 1.35rem; margin-top: 0.35rem">{issue.data.title}</h2>
             <p>{issue.data.summary}</p>
-            <a class="btn btn-secondary" href={`/news/${issue.id}`}>Read issue</a>
+            <a class="btn btn-secondary" href={`/news/${issue.id}/`}>Read issue</a>
           </article>
         ))}
       </div>

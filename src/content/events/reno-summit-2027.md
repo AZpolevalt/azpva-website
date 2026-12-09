@@ -3,6 +3,7 @@ title: Reno Pole Vault Summit
 type: travel
 dates: January 15–16, 2027
 startDate: 2027-01-15
+endDate: 2027-01-16
 location: Reno, Nevada
 price: AZPVA Travel Fee $299 (+ summit registration & travel)
 status: open

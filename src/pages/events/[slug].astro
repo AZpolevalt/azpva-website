@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { eventJsonLd } from '../../lib/structured-data';
 import { getCollection, render } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -12,12 +13,14 @@ export async function getStaticPaths() {
 
 const { event } = Astro.props;
 const { Content } = await render(event);
+const pageUrl = new URL(`/events/${event.id}/`, Astro.site).href;
+const jsonLd = eventJsonLd(event, pageUrl);
 const { registerUrl, registerLabel, officialRegisterUrl, officialRegisterLabel, status } = event.data;
 const pushPressLabel = registerLabel ?? 'Sign up (PushPress)';
 const officialLabel = officialRegisterLabel ?? 'Official registration';
 ---
 
-<BaseLayout title={event.data.title} description={event.data.summary}>
+<BaseLayout title={event.data.title} description={event.data.summary} jsonLd={jsonLd}>
   <section class="page-hero">
     <div class="container">
       <p class="eyebrow">{event.data.type}</p>
@@ -67,10 +70,10 @@ const officialLabel = officialRegisterLabel ?? 'Official registration';
             {pushPressLabel}
           </a>
         ) : status === 'coming-soon' || status === 'closed' ? null : (
-          <a class="btn btn-primary" href="/contact">Ask about registration</a>
+          <a class="btn btn-primary" href="/contact/">Ask about registration</a>
         )}
         <a class="btn btn-secondary" href="tel:+14807666017">Call (480) 766-6017</a>
-        <a class="btn btn-secondary" href="/events">All events</a>
+        <a class="btn btn-secondary" href="/events/">All events</a>
       </p>
     </div>
   </section>

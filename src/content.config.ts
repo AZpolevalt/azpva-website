@@ -33,6 +33,8 @@ const camps = defineCollection({
     title: z.string(),
     dates: z.string(),
     startDate: z.coerce.date(),
+    /** Last day when `dates` is a range. Date only, matching the dates line. */
+    endDate: z.coerce.date().optional(),
     ages: z.string().optional(),
     price: z.string().optional(),
     status: z.enum(['open', 'full', 'coming-soon', 'closed']).default('open'),
@@ -51,6 +53,10 @@ const events = defineCollection({
     type: z.enum(['competition', 'travel', 'training', 'other']),
     dates: z.string(),
     startDate: z.coerce.date(),
+    /** Last day when `dates` is a range. Date only, matching the dates line. */
+    endDate: z.coerce.date().optional(),
+    /** One calendar day per session when a page lists several separate dates. */
+    sessionDates: z.array(z.string().regex(/^\d{4}-\d{2}-\d{2}$/)).optional(),
     location: z.string().optional(),
     price: z.string().optional(),
     status: z.enum(['open', 'full', 'coming-soon', 'closed']).default('open'),
