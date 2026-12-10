@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { serviceAreaLine } from '../data/service-area';
 ---
 
 <BaseLayout
@@ -31,6 +32,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           23238 S. Via Del Arroyo<br />
           Queen Creek, AZ 85142
         </p>
+        <p class="muted">{serviceAreaLine()}</p>
         <p class="muted">
           Memberships are typically enrolled by phone. After you join, staff will help you reserve clinics via PushPress.
         </p>

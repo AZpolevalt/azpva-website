@@ -2,6 +2,7 @@
 title: Winter Camp 2026
 dates: December 29–30, 2026
 startDate: 2026-12-29
+endDate: 2026-12-30
 ages: Typically ages 12–18 (exceptions case-by-case)
 price: Commuter $399 · Overnighter $599
 status: open

@@ -3,6 +3,11 @@ title: Winter Vault Series
 type: training
 dates: Saturdays — January 9, January 23, February 6, and February 27, 2027
 startDate: 2027-01-09
+sessionDates:
+  - "2027-01-09"
+  - "2027-01-23"
+  - "2027-02-06"
+  - "2027-02-27"
 location: Arizona Pole Vault Academy
 status: open
 registerUrl: https://azpva.pushpress.com/landing/plans/plan_db18ad4eb792aa

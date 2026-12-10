@@ -16,5 +16,5 @@ const { title, dates, summary, type, location, href } = Astro.props;
   <h3>{title}</h3>
   <p class="muted">{dates}{location ? ` · ${location}` : ''}</p>
   <p>{summary}</p>
-  <a class="btn btn-secondary" href={href} style="margin-top: 0.5rem">Learn more</a>
+  <a class="btn btn-secondary" href={href} style="margin-top: 0.5rem">Learn more about {title}</a>
 </article>

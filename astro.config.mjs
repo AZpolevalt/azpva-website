@@ -6,6 +6,7 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://arizonapolevaultacademy.com',
   output: 'static',
+  trailingSlash: 'always',
   compressHTML: true,
   integrations: [sitemap()],
 });

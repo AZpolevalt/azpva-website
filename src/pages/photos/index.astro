@@ -28,12 +28,12 @@ const { albums, photosByAlbum } = await loadPhotoArchive();
           const dateLabel = albumDateLabel(album);
           return (
             <article class="card album-card">
-              <a class="album-card-link" href={`/photos/${album.id}`}>
+              <a class="album-card-link" href={`/photos/${album.id}/`}>
                 <div class="album-card-media">
                   {cover ? (
                     <img
                       src={cover.data.thumb ?? cover.data.src}
-                      alt=""
+                      alt={album.data.title}
                       width={cover.data.thumbWidth ?? cover.data.width}
                       height={cover.data.thumbHeight ?? cover.data.height}
                       loading="lazy"

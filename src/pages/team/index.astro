@@ -29,7 +29,7 @@ const coaches = (await getCollection('coaches')).sort((a, b) => a.data.order - b
             credentials={coach.data.credentials}
             pbs={coach.data.pbs}
             image={coach.data.image}
-            href={`/team/${coach.id}`}
+            href={`/team/${coach.id}/`}
           />
         ))}
       </div>

@@ -37,7 +37,7 @@ const winterVault = (await getCollection('events')).find((event) => event.id ===
             summary={camp.data.summary}
             price={camp.data.price}
             status={camp.data.status}
-            href={`/camps/${camp.id}`}
+            href={`/camps/${camp.id}/`}
           />
         ))}
         {winterVault && (
@@ -47,7 +47,7 @@ const winterVault = (await getCollection('events')).find((event) => event.id ===
             summary={winterVault.data.summary}
             type={winterVault.data.type}
             location={winterVault.data.location}
-            href={`/events/${winterVault.id}`}
+            href={`/events/${winterVault.id}/`}
           />
         )}
         <CampCard
@@ -62,7 +62,7 @@ const winterVault = (await getCollection('events')).find((event) => event.id ===
             summary={camp.data.summary}
             price={camp.data.price}
             status={camp.data.status}
-            href={`/camps/${camp.id}`}
+            href={`/camps/${camp.id}/`}
           />
         ))}
       </div>
