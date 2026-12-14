@@ -9,7 +9,7 @@ price: AZPVA Travel Fee $299 (+ summit registration & travel)
 status: open
 registerUrl: https://azpva.pushpress.com/landing/events/cal-99c7f8e912614e818665973cf784/login
 registerLabel: AZPVA coaching & pole transport ($299)
-officialRegisterUrl: https://polevaultsummit.org
+officialRegisterUrl: https://polevaultsummit.org/coming-soon/
 officialRegisterLabel: Register for the Summit
 summary: Flagship AZPVA travel trip to the Reno Pole Vault Summit — ~20 pits under one roof, clinics and elite competition, with coaching and pole transport included in the $299 travel fee.
 featured: true
@@ -21,7 +21,7 @@ featured: true
 
 Attending with AZPVA takes two separate signups. The buttons at the top of this page go to each one.
 
-1. **Register for the Summit** on the official Summit site, [polevaultsummit.org](https://polevaultsummit.org). That is meet registration for athletes, coaches, parents, and spectators. Registration opens in September. Last year’s rates are in the table below.
+1. **Register for the Summit** on the [official Summit site](https://polevaultsummit.org/coming-soon/). That is meet registration for athletes, coaches, parents, and spectators. Registration and pricing are set by the Summit.
 2. **Sign up for AZPVA coaching and pole transport ($299)** on this page through PushPress. The travel fee covers coaching, pole transport, and usage. It does not include Summit registration, flights, hotel, or meals.
 
 ## The pinnacle of pole vault events
@@ -45,7 +45,7 @@ Please thoroughly go through the competition website. It should be able to answe
 **Travel note:** You do not need to rent a car. The Summit typically has shuttle systems available for transportation between the airport, hotel, and competition venue.
 
 - **Official site:** [polevaultsummit.org](https://polevaultsummit.org)
-- **Register for the Summit:** [Register for the Summit](https://polevaultsummit.org) — athletes, coaches, parents, and spectators. This is separate from the AZPVA $299 coaching and pole-transport signup.
+- **Register for the Summit:** [Register for the Summit](https://polevaultsummit.org/coming-soon/) — athletes, coaches, parents, and spectators. This is separate from the AZPVA $299 coaching and pole-transport signup.
 - **Meet video (must watch):** [Click Here](https://youtu.be/PJycQxpr7zw)
 
 ## AZPVA itinerary
@@ -76,32 +76,32 @@ Your credentials will have shuttle schedules on them. Be sure you know where shu
 
 Travel home.
 
-## Summit registration costs
+## Summit registration
 
-Based on last year’s registration pricing:
+Registration and pricing are set by the Summit. Register through the official Summit site.
 
-| Registration type | Early bird (ending Sept. 30) | Normal (ending Nov. 30) | Late (ending Dec. 31) |
-| --- | --- | --- | --- |
-| Athlete | $125.00 | $150.00 | $185.00 |
-| Coach | $85.00 | $100.00 | $100.00 |
-| Parent | $50.00 | $65.00 | $65.00 |
-| Spectator | $45.00 | $45.00 | $45.00 |
+<p class="event-cta-actions"><a class="btn btn-primary" href="https://polevaultsummit.org/coming-soon/" target="_blank" rel="noopener noreferrer">Register for the Summit</a></p>
 
-Registration opens in September on the [official Summit site](https://polevaultsummit.org).
+## Hotels
+
+The Grand Sierra Resort group rate closed on December 14, 2026.
+
+Courtyard Reno Downtown is the official overflow hotel through December 31, 2026.
+
+<p class="event-cta-actions"><a class="btn btn-secondary" href="https://www.marriott.com/event-reservations/reservation-link.mi?id=1788288658741&key=GRP&app=resvlink" target="_blank" rel="noopener noreferrer">Book the Courtyard group rate</a></p>
 
 ## Travel info / estimated costs
 
 - **Flight round trip:** Approximately $300
-- **Meet hotel:** 3 nights at approximately $99 per night, plus resort fees and taxes — approximately $400 total
+- **Meet hotel:** Book separately. See Hotels above.
 - **Meals / miscellaneous:** Approximately $200
 - **AZPVA Travel Fee:** $299
-- **Estimated trip total:** Approximately $1,200
 
 ## AZPVA Travel Fee
 
 The AZPVA travel fee covers **coaching, pole transport, and usage**. Poles will be consolidated into as few bags as possible and shipped through Southwest Cargo to make travel easier for athletes and families. No one will have to travel with poles.
 
-This $299 signup does not register you for the Summit. Complete meet registration at [polevaultsummit.org](https://polevaultsummit.org), then sign up for the AZPVA travel fee here.
+This $299 signup does not register you for the Summit. Complete meet registration on the [official Summit site](https://polevaultsummit.org/coming-soon/), then sign up for the AZPVA travel fee here.
 
 **AZPVA signup is open:** [Sign up for coaching and pole transport (PushPress)](https://azpva.pushpress.com/landing/events/cal-99c7f8e912614e818665973cf784/login)
 
